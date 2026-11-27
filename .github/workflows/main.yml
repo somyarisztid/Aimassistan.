@@ -9,7 +9,7 @@ on:
       - master
 
 permissions:
-  contents: read2
+  contents: read
 
 jobs:
   build:
